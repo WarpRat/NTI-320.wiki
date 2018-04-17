@@ -20,7 +20,7 @@
 
 * Why would you choose to configure a dependency in Nagios?
 
->To help pinpoint where problems in your environment are. If a core switch between your nagios server and a service that you want to monitor goes down, the service may not be down for everyone, and diverting resources from the switch that's out to a service that may not be down will lead to a longer overall recovery time.
+>To help pinpoint where problems in your environment are. If a core switch between your nagios server and a >service that you want to monitor goes down, the service may not be down for everyone, and diverting resources >from the switch that's out to a service that may not be down will lead to a longer overall recovery time.
 
 * Make a quick diagram of dependencies in your network.
 
