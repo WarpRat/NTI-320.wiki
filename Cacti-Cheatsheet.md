@@ -27,7 +27,7 @@
   * Select the desired **RRA**
   * Enter desired **Data Source Name**
   * Enter a valid **Maximum Value**
-  * Enter the proper **Data Source Type** this can be queried using the snmpwalk command above or by checking https://www.mibdepot.com
+  * Enter the proper **Data Source Type** this can be queried using the snmpwalk command above or by checking http://www.mibdepot.com
   * Click **Create**
   * Enter the proper **OID** (again checking snmpwalk or the web if it's unknown)
   * Click **Save**
